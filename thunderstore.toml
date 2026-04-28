@@ -1,0 +1,31 @@
+[config]
+schemaVersion = "1.0.0"
+
+[package]
+namespace = "Binbin"
+name = "Koofemans_Cards"
+versionNumber = "1.0.0"
+description = "Adds over 500 new cards. "
+websiteUrl = "https://github.com/binbinmods/Koofemans400"
+containsNsfwContent = false
+
+[package.dependencies]
+BepInEx-BepInExPack_AcrossTheObelisk = "5.4.23"
+
+[build]
+icon = "./icon.png"
+readme = "./README.md"
+outdir = "./build"
+
+[[build.copy]]
+source = "./Koofemans400"
+target = ""
+
+
+[publish]
+repository = "https://thunderstore.io"
+communities = [ "across-the-obelisk", ]
+[publish.categories]
+across-the-obelisk = [ "mods", "cards"]
+
+

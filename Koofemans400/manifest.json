@@ -1,0 +1,7 @@
+{
+  "name": "Koofemans_Cards",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/binbinmods/Koofemans400",
+  "description": "Adds over 500 cards to the game.",
+  "dependencies": ["BepInEx-BepInExPack_AcrossTheObelisk-5.4.23", "meds-Obeliskial_Content-1.7.5"]
+}
